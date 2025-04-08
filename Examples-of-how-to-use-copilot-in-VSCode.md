@@ -9,4 +9,8 @@ Example 1: Implementing a small feature
 <img width="829" alt="Screenshot 2025-04-08 at 03 15 03" src="https://github.com/user-attachments/assets/71067263-d786-43bd-bd01-06051b69f190" />
 <img width="382" alt="Screenshot 2025-04-08 at 03 15 26" src="https://github.com/user-attachments/assets/49eecbc6-1597-4f36-896f-a4b7335f66d4" />
 
+Example 2: Something is wrong 
+<img width="941" alt="Screenshot 2025-04-08 at 03 24 29" src="https://github.com/user-attachments/assets/9a24cb15-5d8e-405f-a4e2-296043a169d4" />
+<img width="364" alt="Screenshot 2025-04-08 at 03 25 07" src="https://github.com/user-attachments/assets/7232fdbd-ced1-4b86-910e-b30bbb880bbf" />
+
 
