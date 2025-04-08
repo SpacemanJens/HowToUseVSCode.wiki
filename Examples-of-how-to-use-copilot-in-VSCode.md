@@ -10,7 +10,8 @@ Example 1: Implementing a small feature
 <img width="382" alt="Screenshot 2025-04-08 at 03 15 26" src="https://github.com/user-attachments/assets/49eecbc6-1597-4f36-896f-a4b7335f66d4" />
 
 Example 2: Something is wrong 
-<img width="941" alt="Screenshot 2025-04-08 at 03 24 29" src="https://github.com/user-attachments/assets/9a24cb15-5d8e-405f-a4e2-296043a169d4" />
-<img width="364" alt="Screenshot 2025-04-08 at 03 25 07" src="https://github.com/user-attachments/assets/7232fdbd-ced1-4b86-910e-b30bbb880bbf" />
+<img width="1016" alt="Screenshot 2025-04-08 at 04 20 07" src="https://github.com/user-attachments/assets/998088ad-4488-4791-8ab9-a78efc815326" />
+<img width="365" alt="Screenshot 2025-04-08 at 04 20 38" src="https://github.com/user-attachments/assets/4a2bed23-e21c-4078-ab66-419fc55afc3b" />
+
 
 
