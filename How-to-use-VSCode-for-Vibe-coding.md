@@ -28,3 +28,15 @@ GAME-SETUP: The player must enter a name. To start with no buttons will show. Wh
 IN-GAME: A Stratego character is represented by a circle to move around in the game area. The circle will not show the ranking before the first battle. The players on the blue team have blue circles and the players on the red team have red circles. The players can move freely aground on the game area including the flag. They cannot occupy the same space not even players on the same team. If two players on different teams touch each other, then there is a battle. The players that are in battle cannot move and their Stratego rank is revealed. After three second, the looser of the battle is removed from the game area and from the character list. If they have the same rank, then they are both removed and if the two flags battle, then the game has finished with a draw. The winner will continue but now with a revealed rank. When loosing a battle it is possible to choose a new character from the character list. If a player that is not the flag touches the flag from the other team, then the first team has won the game and the game state changes to GAME-FINISHED.
 GAME-FINISHED: When a game has finished, then it is displayed to all players which team has won the game and it is possible for the HOST to start a new game.
 ```
+This produced a working multiplayer game with login, character selection (Core command must be selected first), movement in the game area, battles and status messages:
+<img width="433" alt="Screenshot 2025-04-17 at 05 39 45" src="https://github.com/user-attachments/assets/4aa43793-d5aa-4bc5-ba14-b6b9c43bfc81" />
+<img width="998" alt="Screenshot 2025-04-17 at 05 40 47" src="https://github.com/user-attachments/assets/338399a4-5176-4976-a905-7d5fc8d25cf8" />
+However, there was a design bug. The character list for selection was not shared between the players, when a player has lost a peace, it should disapear from the list for all the players on that team. Here is the interaction that solved it:
+<img width="304" alt="Screenshot 2025-04-17 at 05 50 48" src="https://github.com/user-attachments/assets/c198503a-2585-4a75-ae5e-5954c64e7e9b" />
+<img width="292" alt="Screenshot 2025-04-17 at 05 51 09" src="https://github.com/user-attachments/assets/77593960-9034-4451-9415-85074e9c5eb9" />
+<img width="298" alt="Screenshot 2025-04-17 at 05 51 33" src="https://github.com/user-attachments/assets/cfa089ef-cce8-4996-b0fc-7dcef004d0f0" />
+<img width="288" alt="Screenshot 2025-04-17 at 05 52 06" src="https://github.com/user-attachments/assets/85ba5e69-d695-40c4-999c-3a1cacb0acae" />
+
+
+
+
