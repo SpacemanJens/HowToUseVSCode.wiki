@@ -36,6 +36,11 @@ However, there was a design bug. The character list for selection was not shared
 <img width="292" alt="Screenshot 2025-04-17 at 05 51 09" src="https://github.com/user-attachments/assets/77593960-9034-4451-9415-85074e9c5eb9" />
 <img width="298" alt="Screenshot 2025-04-17 at 05 51 33" src="https://github.com/user-attachments/assets/cfa089ef-cce8-4996-b0fc-7dcef004d0f0" />
 <img width="288" alt="Screenshot 2025-04-17 at 05 52 06" src="https://github.com/user-attachments/assets/85ba5e69-d695-40c4-999c-3a1cacb0acae" />
+Here is another example fixing a bug:
+<img width="300" alt="Screenshot 2025-04-20 at 07 45 10" src="https://github.com/user-attachments/assets/745b077f-56b0-40e2-a1b0-d91e3de04ff7" />
+<img width="305" alt="Screenshot 2025-04-20 at 07 45 34" src="https://github.com/user-attachments/assets/94ab455a-ac06-4e5c-a04c-cf7d25cea907" />
+<img width="1264" alt="Screenshot 2025-04-20 at 07 45 53" src="https://github.com/user-attachments/assets/de680628-662d-43c7-998d-026a9344a5f6" />
+
 
 
 
