@@ -13,5 +13,7 @@ Example 2: Something is wrong
 <img width="1016" alt="Screenshot 2025-04-08 at 04 20 07" src="https://github.com/user-attachments/assets/998088ad-4488-4791-8ab9-a78efc815326" />
 <img width="365" alt="Screenshot 2025-04-08 at 04 20 38" src="https://github.com/user-attachments/assets/4a2bed23-e21c-4078-ab66-419fc55afc3b" />
 
+Refactoring:
+<img width="1339" alt="Screenshot 2025-04-20 at 19 13 41" src="https://github.com/user-attachments/assets/691a687d-3f39-4030-8baa-55e833d15389" />
 
 
