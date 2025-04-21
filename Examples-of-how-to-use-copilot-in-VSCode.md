@@ -16,4 +16,6 @@ Example 2: Something is wrong
 Refactoring:
 <img width="1339" alt="Screenshot 2025-04-20 at 19 13 41" src="https://github.com/user-attachments/assets/691a687d-3f39-4030-8baa-55e833d15389" />
 
+Another example:
+<img width="1364" alt="Screenshot 2025-04-21 at 04 36 26" src="https://github.com/user-attachments/assets/f48de7e5-4054-4f7c-aaa3-5179bb9737e9" />
 
